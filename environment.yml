@@ -1,0 +1,8 @@
+name: variant_calling
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - bwa
+  - samtools
+  - bcftools

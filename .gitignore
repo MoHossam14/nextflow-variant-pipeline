@@ -1,0 +1,12 @@
+work/
+.nextflow/
+.nextflow.log*
+*.sam
+*.bam
+*.bai
+*.bwt
+*.pac
+*.ann
+*.amb
+*.sa
+*.fai
